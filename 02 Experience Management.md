@@ -13,3 +13,5 @@ Click on it.
 Once you click on the experience, you should see a menu with a bunch of options, as shown in the image below.
 
 <img width="287" height="901" alt="The image shows the Experience management panel." src="https://github.com/user-attachments/assets/796966a3-70a3-441f-a822-61bb7a598f03" />
+
+Please keep in mind that Roblox is constantly changing things, so the image might be outdated.
