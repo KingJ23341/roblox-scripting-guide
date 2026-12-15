@@ -17,3 +17,7 @@ When Roblox Studio opens, you may be prompted to sign in via your browser or wit
 Once signed in, you should land on the Studio home screen or onboarding screen.
 
 <img width="1900" height="953" alt="image" src="https://github.com/user-attachments/assets/5ad03863-45ea-4145-ac9f-858c1c288955" />
+
+For this tutorial, we will select "Baseplate".
+
+<img width="1645" height="370" alt="imageproof" src="https://github.com/user-attachments/assets/61f595ce-c029-446d-a007-113af0aa0f85" />
