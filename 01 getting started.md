@@ -21,3 +21,19 @@ Once signed in, you should land on the Studio home screen or onboarding screen.
 For this tutorial, we will select "Baseplate".
 
 <img width="1645" height="370" alt="imageproof" src="https://github.com/user-attachments/assets/61f595ce-c029-446d-a007-113af0aa0f85" />
+
+Once you create the experience, you should be greeted with the experience open.
+
+<img width="1912" height="972" alt="image" src="https://github.com/user-attachments/assets/b0b98d7b-c00b-4504-8d58-6533a9ab5e0e" />
+
+To publish the game, click "File" -> "Publish to Roblox".
+
+<img width="681" height="433" alt="image2" src="https://github.com/user-attachments/assets/9b52673a-8395-4233-84a1-c8d4ef0808c5" />
+
+<img width="377" height="822" alt="image2" src="https://github.com/user-attachments/assets/d69b387c-f6ab-4332-896c-cbd8489c4eae" />
+
+Once you've clicked Publish to Roblox, a menu will appear asking you to name your experience. You can name it anything you'd like as long as it adheres to Roblox's Terms of Service.
+
+<img width="1232" height="727" alt="image" src="https://github.com/user-attachments/assets/76e50be8-0f20-409f-98d2-a307f167dd7f" />
+
+The Data Sharing option sends your game to be trained for AI. If you do not like AI, turn this setting off. If it's green, then it's on, if it's to the left it's off.
