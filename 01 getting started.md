@@ -37,3 +37,5 @@ Once you've clicked Publish to Roblox, a menu will appear asking you to name you
 <img width="1232" height="727" alt="image" src="https://github.com/user-attachments/assets/76e50be8-0f20-409f-98d2-a307f167dd7f" />
 
 The Data Sharing option sends your game to be trained for AI. If you do not like AI, turn this setting off. If it's green, then it's on, if it's to the left it's off.
+
+When you're ready, click the "Next" button.
