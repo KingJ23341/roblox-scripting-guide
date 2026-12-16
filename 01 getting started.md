@@ -39,3 +39,18 @@ Once you've clicked Publish to Roblox, a menu will appear asking you to name you
 The Data Sharing option sends your game to be trained for AI. If you do not like AI, turn this setting off. If it's green, then it's on, if it's to the left it's off.
 
 When you're ready, click the "Next" button.
+
+
+You should see a "Publishing in Progress" screen.
+
+<img width="1087" height="645" alt="image" src="https://github.com/user-attachments/assets/9d01bdc7-af8f-48f1-9c4b-1a59fba61dae" />
+
+When it's finished, you should be greeted with a screen telling you it published, and giving you options to make the game public.
+
+<img width="808" height="733" alt="image" src="https://github.com/user-attachments/assets/1557ff1e-4aa8-4a13-9f52-83ec154734a5" />
+
+Press "Done" to close the UI.
+
+<img width="701" height="727" alt="pressdone" src="https://github.com/user-attachments/assets/8ecb6766-bf59-478c-8402-bf2efad8b54d" />
+
+Now if we go back to the [Creator Dashboard](https://create.roblox.com/), and go to our Creations, we should see our game there.
