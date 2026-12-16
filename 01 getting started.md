@@ -54,3 +54,5 @@ Press "Done" to close the UI.
 <img width="701" height="727" alt="pressdone" src="https://github.com/user-attachments/assets/8ecb6766-bf59-478c-8402-bf2efad8b54d" />
 
 Now if we go back to the [Creator Dashboard](https://create.roblox.com/), and go to our Creations, we should see our game there.
+
+https://github.com/user-attachments/assets/e9a3ecb9-2342-478f-847e-55671cc61a9c
