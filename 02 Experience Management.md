@@ -26,3 +26,23 @@ There is also an Edit in Studio button. When you click it, it opens up Roblox St
 The View on Roblox button opens the experience window in a new tab on the Roblox website.
 
 Play in Browser is a new feature, and plays the game in your browser without opening the Roblox Player Application.
+
+
+## Manage Audience
+The Manage Audience page shows you important details about who you can publish to, and who can access your game.
+
+<img width="2509" height="902" alt="image" src="https://github.com/user-attachments/assets/26fe9c49-1c77-47f1-a8d8-c1630d8866ba" />
+
+At the top there is an "Invite Early Testers" button, which in other words gives specific users access to play your game, even if they are out of your age group, or under 16.
+
+<img width="1797" height="256" alt="image" src="https://github.com/user-attachments/assets/cd3a4152-e723-4c74-9d1a-639d2fc0a808" />
+
+Clicking Release publicly on Roblox makes the game public to anyone 16+.
+
+<img width="1844" height="228" alt="image" src="https://github.com/user-attachments/assets/bf6a29d3-3ed3-4b7f-a2ba-a0ddc352da2a" />
+
+Scrolling down you can see the requirements to reach more users on Roblox.
+
+<img width="1861" height="1061" alt="image" src="https://github.com/user-attachments/assets/c2dd9613-5f81-4b90-8eca-4e0e98342d8c" />
+
+These requirements can change, and the image might not be up-to-date. Always refer to the most recent version on the experience page for up-to-date information.
