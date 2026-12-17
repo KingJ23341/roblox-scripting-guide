@@ -53,3 +53,14 @@ The Game Details page shows information about your experience that is publicly a
 <img width="1592" height="602" alt="image" src="https://github.com/user-attachments/assets/60062ba5-fba8-46e3-9210-f14e0dc22260" />
 <img width="1506" height="658" alt="image" src="https://github.com/user-attachments/assets/930df8e6-ddeb-4078-bc0a-9d10c6a0c857" />
 <img width="1570" height="698" alt="image" src="https://github.com/user-attachments/assets/54e92a98-2181-49b4-b598-f8d215e6cb60" />
+
+## Content Ratings
+The Content Ratings page is where you can submit your questionaire to get your experience rated.<img width="2503" height="1122" alt="image" src="https://github.com/user-attachments/assets/07175ef5-9e69-4c84-ac7c-a67f55864f3b" />
+
+## Places
+The Places tab is under "Configuration". This is where you can view all the sub places you have created under the Universe. The place with a star is the starting place.
+<img width="2523" height="1085" alt="image" src="https://github.com/user-attachments/assets/b7f49ee3-6510-40ff-b8af-cc261771d1a2" />
+
+## Chat
+The Chat tab is where you can enable Strong Language, Cross-Server Chat, and customize the quick words for your experience.
+<img width="2558" height="315" alt="image" src="https://github.com/user-attachments/assets/3307283d-13e6-4802-88fa-afd71468520b" />
