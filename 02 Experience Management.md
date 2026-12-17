@@ -76,3 +76,19 @@ The Permissions tab is where you can manage who can play your game, who can edit
 ## Configs
 Configs allow for you to update information in real time, such as a leader board color, amount of coins you get for beating a level, etc.
 <img width="1525" height="1066" alt="image" src="https://github.com/user-attachments/assets/459f5615-4f6d-49d1-a6f3-a28933af991d" />
+
+## Experiments
+The Experiments tab is where you can conduct Experiments for your experience to see how it affects players.
+<img width="1456" height="768" alt="image" src="https://github.com/user-attachments/assets/c1abd647-57ac-4ed4-a008-294bd74c6210" />
+
+## Secrets
+The Secrets page is where you store important information, such as API Keys, Webhook URLs to be secure and safe from exploiters and cannot be access from the client.
+<img width="1511" height="1097" alt="image" src="https://github.com/user-attachments/assets/17462eec-5d9e-4254-a5ed-5cccec91c9ce" />
+
+## Webhooks
+Webhooks notify your apps when an event occurs.
+<img width="1368" height="819" alt="image" src="https://github.com/user-attachments/assets/cd668993-95f5-4ffa-9553-b621260012e9" />
+
+## Datastores Manager
+The Datastores Manager allows you to view all active Datastores in your experience, as well as the value of the keys inside of them. You can manage RTBF (Right to be Forgotten) requests there by setting up a template to automatically erase a player's data when a RTBF request is sent. You can also view your usage limit for Datastores.
+<img width="1489" height="765" alt="image" src="https://github.com/user-attachments/assets/906abb85-d637-4e13-8f87-0effcb244008" />
