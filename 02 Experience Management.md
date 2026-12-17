@@ -47,3 +47,9 @@ Scrolling down you can see the requirements to reach more users on Roblox.
 
 These requirements can change, and the image might not be up-to-date. Always refer to the most recent version on the experience page for up-to-date information.
 
+## Game Details
+The Game Details page shows information about your experience that is publicly available to other users, such as the thumbnails, icon, description, title, and promotional text.
+<img width="1598" height="511" alt="image" src="https://github.com/user-attachments/assets/0261135a-213c-40e7-86f5-5f7f5ba1194d" />
+<img width="1592" height="602" alt="image" src="https://github.com/user-attachments/assets/60062ba5-fba8-46e3-9210-f14e0dc22260" />
+<img width="1506" height="658" alt="image" src="https://github.com/user-attachments/assets/930df8e6-ddeb-4078-bc0a-9d10c6a0c857" />
+<img width="1570" height="698" alt="image" src="https://github.com/user-attachments/assets/54e92a98-2181-49b4-b598-f8d215e6cb60" />
