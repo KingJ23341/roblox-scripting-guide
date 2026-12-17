@@ -64,3 +64,15 @@ The Places tab is under "Configuration". This is where you can view all the sub 
 ## Chat
 The Chat tab is where you can enable Strong Language, Cross-Server Chat, and customize the quick words for your experience.
 <img width="2558" height="315" alt="image" src="https://github.com/user-attachments/assets/3307283d-13e6-4802-88fa-afd71468520b" />
+
+## Custom Matchmaking
+Custom Matchmaking tab is where you can manage the server matchmaking algorithm to prioritize new servers, older servers, putting players in servers where more people can chat with them, etc.
+<img width="1447" height="982" alt="image" src="https://github.com/user-attachments/assets/12f884d6-c158-403b-9eaf-7961371a6e0c" />
+
+## Permissions
+The Permissions tab is where you can manage who can play your game, who can edit your game, and see what permissions assets in your game have.
+<img width="1451" height="1081" alt="image" src="https://github.com/user-attachments/assets/81a8ed7d-85e1-4b0a-9326-e8a15de21305" />
+
+## Configs
+Configs allow for you to update information in real time, such as a leader board color, amount of coins you get for beating a level, etc.
+<img width="1525" height="1066" alt="image" src="https://github.com/user-attachments/assets/459f5615-4f6d-49d1-a6f3-a28933af991d" />
