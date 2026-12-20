@@ -92,3 +92,30 @@ Webhooks notify your apps when an event occurs.
 ## Datastores Manager
 The Datastores Manager allows you to view all active Datastores in your experience, as well as the value of the keys inside of them. You can manage RTBF (Right to be Forgotten) requests there by setting up a template to automatically erase a player's data when a RTBF request is sent. You can also view your usage limit for Datastores.
 <img width="1489" height="765" alt="image" src="https://github.com/user-attachments/assets/906abb85-d637-4e13-8f87-0effcb244008" />
+
+## Leaderboards
+The Leaderboards tab connects an Ordered DataStore from your experience so it can display player rankings alongside the player list. Keep the image credit in the alt text or caption, and verify current setup options in the Creator Dashboard since Roblox updates these menus often.
+<img width="648" height="308" alt="image credit: https://devforum.roblox.com/t/full-release-add-persistent-friends-and-global-leaderboards-easily/4832224" src="https://github.com/user-attachments/assets/765b27e8-9c26-4d59-adb0-08b9cb016d32" />
+
+<img width="2500" height="1207" alt="image" src="https://github.com/user-attachments/assets/b3bc0587-3014-4478-a3ed-7bb69be1db24" />
+
+## Extended Services
+The Extended Services tab is where you can turn on and manage extra features beyond your game's normal server code, such as connecting to external tools, databases, or other Roblox services.
+<img width="2369" height="1116" alt="image" src="https://github.com/user-attachments/assets/39d3e193-bb69-43ec-874f-3a2d3853d1be" />
+
+## Analytics
+The analytics tab houses a bunch of useful sub-categories, such as Retention, Engagement, Aquisition, Demographics, and more!
+<img width="525" height="908" alt="image" src="https://github.com/user-attachments/assets/f44db11e-cd22-465b-ba4d-e70cf5215291" />
+
+## Retention
+The Retention tab shows how often players come back to your experience after their first visit, like Day 1, Day 7, and Day 30 return rates. You can use these numbers to see if players enjoy the game enough to keep coming back or where they tend to drop off.
+<img width="2526" height="1251" alt="image" src="https://github.com/user-attachments/assets/dc5af974-5af7-4d05-bd6d-cf944e1793b2" />
+
+## Engagement
+The Engagement tab shows how active players are while they are in your experience, including average session length, total playtime, and daily active users (DAU). You can use these stats to see how long players are sticking around and whether updates are keeping them interested.
+<img width="2450" height="1173" alt="image" src="https://github.com/user-attachments/assets/be233b1f-38e8-475b-b776-7646dcc40631" />
+
+## Acquisition
+The Acquisition tab shows where your new players are coming from, such as search, recommendations, external links, or sponsor ads. You can use it to see which sources actually bring in visitors and which ones are worth spending more effort on.
+<img width="2505" height="1087" alt="image" src="https://github.com/user-attachments/assets/c59569c3-76a4-467a-9f53-d2e5803e2472" />
+<img width="2538" height="1084" alt="image" src="https://github.com/user-attachments/assets/0807ee89-5f00-47ed-8d0b-eb18e51474a0" />
