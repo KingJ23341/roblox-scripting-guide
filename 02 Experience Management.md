@@ -119,3 +119,27 @@ The Engagement tab shows how active players are while they are in your experienc
 The Acquisition tab shows where your new players are coming from, such as search, recommendations, external links, or sponsor ads. You can use it to see which sources actually bring in visitors and which ones are worth spending more effort on.
 <img width="2505" height="1087" alt="image" src="https://github.com/user-attachments/assets/c59569c3-76a4-467a-9f53-d2e5803e2472" />
 <img width="2538" height="1084" alt="image" src="https://github.com/user-attachments/assets/0807ee89-5f00-47ed-8d0b-eb18e51474a0" />
+
+## Demographics
+The Demographics tab breaks down who is playing your experience, including their age group, gender, language, and country. You can use this information to see who your main audience is and whether you should translate your game or adjust it for the players you actually have.
+<img width="2497" height="871" alt="image" src="https://github.com/user-attachments/assets/813debd0-3e1c-4dbc-84fb-781a87cd6bf0" />
+<img width="2513" height="1097" alt="image" src="https://github.com/user-attachments/assets/523c8868-9a6b-401f-bda1-73b0997600bf" />
+<img width="1268" height="747" alt="image" src="https://github.com/user-attachments/assets/d4e876b3-efaa-4f5f-942a-d53f235f91ac" />
+<img width="1243" height="1065" alt="image" src="https://github.com/user-attachments/assets/84c1c58e-ef10-41e7-b69f-3079ba22c974" />
+<img width="1237" height="727" alt="image" src="https://github.com/user-attachments/assets/51856848-38b0-470e-bca0-2b52f486443c" />
+
+## Economy
+The Economy tab shows how your experience's in-game currencies and resources are moving, including where players earn them (sources) and where they spend them (sinks). You can use it to spot inflation, balance rewards, and make sure your game economy stays fair.
+<img width="2482" height="1121" alt="image" src="https://github.com/user-attachments/assets/881746ae-13d6-496e-b843-448595e5a94a" />
+
+## Funnels
+The Funnels tab tracks how players move through a specific sequence of steps in your experience, such as a tutorial, onboarding flow, or shop purchase. You can use it to see where players get stuck or leave so you know which steps need to be fixed or simplified.
+<img width="2510" height="1060" alt="image" src="https://github.com/user-attachments/assets/4efc2b8c-6fb4-4230-8c21-5e052e3139ae" />
+
+## Journeys
+The Journeys tab shows the paths players take as they move through your experience, helping you visualize which areas, menus, or actions they visit most often and where they typically go next or exit.
+<img width="2448" height="1098" alt="image" src="https://github.com/user-attachments/assets/4dcd5273-3f02-4971-80d1-7a153d9d6101" />
+
+## Explore
+The Explore tab lets you dig deeper into your experience's data using custom queries, filters, and breakdowns. You can use it to look at daily metrics, compare specific segments of players, and build custom charts beyond the standard dashboards.
+<img width="2559" height="1107" alt="image" src="https://github.com/user-attachments/assets/8df09241-73d5-465c-a0f2-129a7ea0a752" />
